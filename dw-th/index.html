@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AVA chocolate bar</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="AVA chocolate bar">
+<meta property="og:description" content="구매 · 택배 · 매장 안내 · 공식 인스타그램 / Shop · Delivery · Stores">
+<meta property="og:image" content="https://avahub.web.app/img/ig/01.jpg">
+<meta name="theme-color" content="#24140d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="description" content="AVA chocolate bar — 구매·택배·매장 안내, 공식 인스타그램">
+<style>
+  :root{--bg:#24140d;--card:#341f15;--gold:#d9b26f;--cream:#f5e9da;--sub:#b39684}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--cream);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  main{max-width:440px;margin:0 auto;min-height:100svh;display:flex;flex-direction:column}
+  .hd{position:relative}
+  .hd .mz{grid-template-columns:repeat(3,1fr);gap:3px}
+  .hd:after{content:"";position:absolute;left:0;right:0;bottom:0;height:36px;background:linear-gradient(180deg,rgba(36,20,13,0),var(--bg));pointer-events:none}
+  .logo{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#2e1a10 !important;opacity:0}
+  .logo .mark{font-size:40px;text-shadow:none}
+  .brand{position:absolute;left:0;right:0;bottom:14px;text-align:center;z-index:1}
+  .mark{font-family:"Didot","Bodoni 72","Times New Roman",serif;font-size:50px;letter-spacing:.32em;padding-left:.32em;line-height:1;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+  .tag{margin-top:8px;font-size:11px;letter-spacing:.28em;color:var(--gold)}
+  .body{padding:6px 16px 34px}
+  .p{background:var(--gold);color:#2a170e}
+  .s2{background:transparent;color:var(--cream);border:1.5px solid rgba(217,178,111,.55)}
+  h2{margin:28px 2px 10px;font-size:12px;letter-spacing:.24em;color:var(--sub);font-weight:600}
+  .st{display:block;background:var(--card);border-radius:14px;padding:14px 16px;margin-top:10px;text-decoration:none;color:var(--cream)}
+  .st b{font-size:15px}
+  .st span{display:block;margin-top:4px;font-size:12.5px;color:var(--sub)}
+  .more{grid-template-columns:repeat(3,1fr);margin-top:12px;border-radius:14px;overflow:hidden}
+  .foot{margin-top:22px;text-align:center;font-size:11px;color:var(--sub);letter-spacing:.12em;line-height:1.8}
+  
+  .mz{display:grid;gap:4px;grid-auto-flow:dense;width:100%}
+  .tl{position:relative;overflow:hidden;background:#d9c7b5;aspect-ratio:1;opacity:0;animation:in .6s ease forwards;animation-delay:var(--d)}
+  .tl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:opacity .45s}
+  .tl.b{grid-column:span 2;grid-row:span 2}
+  .tl.w{grid-column:span 2;aspect-ratio:auto}
+  .tl.t{grid-row:span 2;aspect-ratio:auto}
+  @keyframes in{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+  .btn{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:12px 18px;border-radius:16px;text-decoration:none;margin-top:12px;transition:transform .12s}
+  .btn:active{transform:scale(.98)}
+  .btn .ic{font-size:22px;width:28px;text-align:center}
+  .btn b{display:block;font-size:17px;font-weight:700}
+  .btn small{display:block;margin-top:3px;font-size:11.5px;opacity:.82}
+  .btn .go{margin-left:auto;font-size:20px;opacity:.7}
+
+  .tl{background:#3a2419}
+  /* 메인 버튼(구매·택배·매장 안내) — 12/24 사장님 선택 1안(골드) */
+  .cta{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;min-height:78px;padding:12px 12px 12px 12px;border-radius:20px;text-decoration:none;margin-top:16px;transition:transform .12s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+  .cta:active{transform:scale(.975)}
+  .cta .ico{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center}
+  .cta .ico .th{display:none}
+  .cta .tx{display:flex;flex-direction:column;min-width:0}
+  .cta .tx b{font-size:17.5px;font-weight:800;letter-spacing:-.02em;line-height:1.25;white-space:nowrap}
+  @media (min-width:400px){.cta .tx b{font-size:19px}.cta{gap:14px;padding:14px}}
+  .cta .en,.igb .en{font-size:12px;font-weight:600;margin-top:4px;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cta .zh,.igb .zh{font-size:12px;font-weight:500;margin-top:1px;white-space:nowrap}
+  .cta .langs span{font-size:10px;font-weight:600;padding:2px 6px;white-space:nowrap;border-radius:999px;line-height:1.5}
+  .cta .arr{flex:none;margin-left:auto;width:32px;height:32px;border-radius:50%;display:grid;place-items:center}
+  /* 1 골드 메탈 + 빛이 지나감 */
+  .v1 .cta{background:linear-gradient(135deg,#f6e2b0 0%,#dcb672 42%,#b9863d 100%);color:#24130b;box-shadow:0 10px 28px rgba(217,178,111,.30),inset 0 1px 0 rgba(255,255,255,.65),inset 0 -2px 0 rgba(0,0,0,.14)}
+  .v1 .cta .ico{background:#24130b;color:#f3dca6;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+  .v1 .cta .en,.v1 .cta .zh{color:#4a2c18}
+  .v1 .cta .arr{background:rgba(36,19,11,.88);color:#f3dca6}
+  .v1 .cta:after{content:"";position:absolute;top:0;bottom:0;width:38%;left:-45%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);animation:sh 4.2s ease-in-out 1.2s infinite}
+  @keyframes sh{0%{left:-45%}30%{left:120%}100%{left:120%}}
+
+  .igb{position:relative;display:flex;align-items:center;gap:12px;min-height:74px;padding:12px;border-radius:20px;text-decoration:none;margin-top:12px;color:#fff;
+       background:linear-gradient(#2e1a10,#2e1a10) padding-box,linear-gradient(120deg,#feda75,#fa7e1e 30%,#d62976 60%,#962fbf 85%,#4f5bd5) border-box;border:2px solid transparent;
+       box-shadow:0 8px 22px rgba(214,41,118,.22);transition:transform .12s;-webkit-tap-highlight-color:transparent}
+  .igb:active{transform:scale(.975)}
+  .igb .ico{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%);box-shadow:0 3px 10px rgba(214,36,159,.35)}
+  .igb .tx{display:flex;flex-direction:column;min-width:0}
+  .igb .tx b{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.25;white-space:nowrap}
+  .igb .en,.igb .zh{color:#e6cfc0}
+  .igb .arr{flex:none;margin-left:auto;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#f5e9da;color:#2a170e}
+  @media (min-width:400px){.igb .tx b{font-size:18px}.igb{gap:14px;padding:14px}}
+
+  .langs4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
+  .lg{display:flex;flex-direction:column;align-items:center;gap:5px;padding:9px 0 7px;border-radius:12px;background:rgba(255,255,255,.05);border:1.5px solid rgba(217,178,111,.22);color:#d9c2b2;font:600 11.5px/1.2 inherit;font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s}
+  .lg svg{width:30px;height:20px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.18);display:block}
+  .lg.on{border-color:#d9b26f;background:rgba(217,178,111,.18);color:#fff}
+  .langs4 + .cta{margin-top:10px}
+  @media (prefers-reduced-motion:reduce){.cta,.cta:after{animation:none!important}}
+</style>
+</head>
+<body>
+<script>document.body.className="v1"</script>
+<main>
+  <div class="hd">
+    <div class="mz">
+      <div class="tl b" style="--d:0ms"><img src="/img/ig/01.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:60ms"><img src="/img/ig/02.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:120ms"><img src="/img/ig/03.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl w logo" style="--d:180ms"><div class="mark">AVA</div><div class="tag">CHOCOLATE BAR</div></div>
+      <div class="tl s" style="--d:240ms"><img src="/img/ig/04.jpg" style="object-position:50% 60%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:300ms"><img src="/img/ig/05.jpg" style="object-position:50% 62%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:360ms"><img src="/img/ig/06.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:420ms"><img src="/img/ig/08.jpg" style="object-position:50% 40%" alt="AVA 제품 사진"></div>
+    </div>
+  </div>
+  <div class="body">
+  <div class="langs4" role="group" aria-label="Language"><button type="button" class="lg" data-l="en"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#b22234"/><rect y="1.538" width="30" height="1.538" fill="#fff"/><rect y="4.615" width="30" height="1.538" fill="#fff"/><rect y="7.692" width="30" height="1.538" fill="#fff"/><rect y="10.769" width="30" height="1.538" fill="#fff"/><rect y="13.846" width="30" height="1.538" fill="#fff"/><rect y="16.923" width="30" height="1.538" fill="#fff"/><rect width="12" height="10.77" fill="#3c3b6e"/><circle cx="1.50" cy="1.40" r="0.42" fill="#fff"/><circle cx="3.75" cy="1.40" r="0.42" fill="#fff"/><circle cx="6.00" cy="1.40" r="0.42" fill="#fff"/><circle cx="8.25" cy="1.40" r="0.42" fill="#fff"/><circle cx="10.50" cy="1.40" r="0.42" fill="#fff"/><circle cx="2.60" cy="3.40" r="0.42" fill="#fff"/><circle cx="4.85" cy="3.40" r="0.42" fill="#fff"/><circle cx="7.10" cy="3.40" r="0.42" fill="#fff"/><circle cx="9.35" cy="3.40" r="0.42" fill="#fff"/><circle cx="1.50" cy="5.40" r="0.42" fill="#fff"/><circle cx="3.75" cy="5.40" r="0.42" fill="#fff"/><circle cx="6.00" cy="5.40" r="0.42" fill="#fff"/><circle cx="8.25" cy="5.40" r="0.42" fill="#fff"/><circle cx="10.50" cy="5.40" r="0.42" fill="#fff"/><circle cx="2.60" cy="7.40" r="0.42" fill="#fff"/><circle cx="4.85" cy="7.40" r="0.42" fill="#fff"/><circle cx="7.10" cy="7.40" r="0.42" fill="#fff"/><circle cx="9.35" cy="7.40" r="0.42" fill="#fff"/><circle cx="1.50" cy="9.40" r="0.42" fill="#fff"/><circle cx="3.75" cy="9.40" r="0.42" fill="#fff"/><circle cx="6.00" cy="9.40" r="0.42" fill="#fff"/><circle cx="8.25" cy="9.40" r="0.42" fill="#fff"/><circle cx="10.50" cy="9.40" r="0.42" fill="#fff"/></svg><span>English</span></button><button type="button" class="lg" data-l="zh"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#de2910"/><polygon points="5.00,2.00 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5.00,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07" fill="#ffde00"/><polygon points="10.50,1.13 10.35,1.84 10.98,2.21 10.26,2.28 10.10,2.99 9.81,2.33 9.09,2.41 9.63,1.92 9.33,1.26 9.96,1.62" fill="#ffde00"/><polygon points="12.17,3.02 12.27,3.73 12.99,3.86 12.34,4.18 12.44,4.90 11.93,4.38 11.28,4.69 11.62,4.05 11.12,3.53 11.83,3.66" fill="#ffde00"/><polygon points="11.83,6.02 12.17,6.66 12.88,6.53 12.38,7.05 12.72,7.69 12.07,7.38 11.56,7.90 11.66,7.18 11.01,6.86 11.73,6.73" fill="#ffde00"/><polygon points="9.50,8.13 10.04,8.62 10.67,8.26 10.37,8.92 10.91,9.41 10.19,9.33 9.90,9.99 9.74,9.28 9.02,9.21 9.65,8.84" fill="#ffde00"/></svg><span>中文</span></button><button type="button" class="lg" data-l="ja"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="6" fill="#bc002d"/></svg><span>日本語</span></button><button type="button" class="lg" data-l="ko"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><g transform="rotate(33.69 15 10)"><circle cx="15" cy="10" r="5" fill="#0047a0"/><path d="M10 10a5 5 0 0 1 10 0a2.5 2.5 0 0 1-5 0a2.5 2.5 0 0 0-5 0z" fill="#cd2e3a"/></g><g fill="#000"><g transform="translate(6.4,4.3) rotate(-56.31)"><rect x="-2" y="-1.30" width="4" height="0.6"/><rect x="-2" y="-0.30" width="4" height="0.6"/><rect x="-2" y="0.70" width="4" height="0.6"/></g><g transform="translate(23.6,15.7) rotate(-56.31)"><rect x="-2" y="-1.30" width="1.75" height="0.6"/><rect x="0.25" y="-1.30" width="1.75" height="0.6"/><rect x="-2" y="-0.30" width="1.75" height="0.6"/><rect x="0.25" y="-0.30" width="1.75" height="0.6"/><rect x="-2" y="0.70" width="1.75" height="0.6"/><rect x="0.25" y="0.70" width="1.75" height="0.6"/></g><g transform="translate(23.6,4.3) rotate(56.31)"><rect x="-2" y="-1.30" width="1.75" height="0.6"/><rect x="0.25" y="-1.30" width="1.75" height="0.6"/><rect x="-2" y="-0.30" width="4" height="0.6"/><rect x="-2" y="0.70" width="1.75" height="0.6"/><rect x="0.25" y="0.70" width="1.75" height="0.6"/></g><g transform="translate(6.4,15.7) rotate(56.31)"><rect x="-2" y="-1.30" width="4" height="0.6"/><rect x="-2" y="-0.30" width="1.75" height="0.6"/><rect x="0.25" y="-0.30" width="1.75" height="0.6"/><rect x="-2" y="0.70" width="4" height="0.6"/></g></g></svg><span>한국어</span></button></div>
+  <a class="cta" data-dest="s" href="https://linktr.ee/ava.chocolate.bar" aria-label="구매 · 택배 · 매장 안내 (링크트리)">
+    <span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+    <span class="tx"><b data-t="cta">구매 · 택배 · 매장 안내</b><span class="en" data-t="cta1">Shop · Delivery · Stores</span><span class="zh" data-t="cta2">购买 · 快递 · 门店</span></span>
+    <span class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+  </a>
+  <a class="igb" data-dest="i" href="https://www.instagram.com/ava.chocolate.bar" aria-label="AVA 공식 인스타그램">
+    <span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="#fff" stroke="none"/></svg></span>
+    <span class="tx"><b data-t="ig">AVA 공식 인스타그램</b><span class="en" data-t="ig1">Official Instagram · @ava.chocolate.bar</span><span class="zh" data-t="ig2">官方 Instagram</span></span>
+    <span class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+  </a>
+    <h2>STORES</h2>
+    <a class="st" id="st1" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%95%84%EC%B0%A8%EC%82%B0%EB%A1%9C%2015-8">
+      <b data-t="s1">서울 성수점</b><span data-t="a1">서울 성동구 아차산로 15-8, 1층</span></a>
+    <a class="st" id="st2" href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%95%A0%EC%9B%94%EC%9D%8D%20%EC%95%A0%EC%9B%94%ED%95%AD%EB%A1%9C%202">
+      <b data-t="s2">제주 애월점</b><span data-t="a2">제주 제주시 애월읍 애월항로 2, 1층</span></a>
+    <h2>MORE</h2>
+    <div class="mz more">
+      <div class="tl w" style="--d:0ms"><img src="/img/ig/07.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:60ms"><img src="/img/ig/09.jpg" style="object-position:50% 60%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:120ms"><img src="/img/ig/10.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:180ms"><img src="/img/ig/11.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:240ms"><img src="/img/ig/13.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl w" style="--d:300ms"><img src="/img/ig/12.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:360ms"><img src="/img/ig/14.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:420ms"><img src="/img/ig/15.jpg" style="object-position:50% 60%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:480ms"><img src="/img/ig/16.jpg" style="object-position:50% 66%" alt="AVA 제품 사진"></div>
+      <div class="tl s" style="--d:540ms"><img src="/img/ig/18.jpg" style="object-position:50% 50%" alt="AVA 제품 사진"></div>
+    </div>
+    <div class="foot"><span data-t="foot">운영 시간은 인스타그램 공지 확인</span><br><br>© AVA</div>
+  </div>
+</main>
+<script>
+// 작은 칸 사진이 몇 초마다 하나씩 다른 제품 사진으로 바뀜(같은 사진이 화면에 겹치지 않게)
+(function(){var P=["/img/ig/01.jpg", "/img/ig/02.jpg", "/img/ig/03.jpg", "/img/ig/04.jpg", "/img/ig/05.jpg", "/img/ig/06.jpg", "/img/ig/07.jpg", "/img/ig/08.jpg", "/img/ig/09.jpg", "/img/ig/10.jpg", "/img/ig/11.jpg", "/img/ig/12.jpg", "/img/ig/13.jpg", "/img/ig/14.jpg", "/img/ig/15.jpg", "/img/ig/16.jpg", "/img/ig/17.jpg", "/img/ig/18.jpg", "/img/ig/19.jpg", "/img/ig/20.jpg", "/img/ig/21.jpg", "/img/ig/22.jpg"],Q={"/img/ig/01.jpg": "50% 50%", "/img/ig/02.jpg": "50% 50%", "/img/ig/03.jpg": "50% 50%", "/img/ig/04.jpg": "50% 60%", "/img/ig/05.jpg": "50% 62%", "/img/ig/06.jpg": "50% 50%", "/img/ig/07.jpg": "50% 50%", "/img/ig/08.jpg": "50% 40%", "/img/ig/09.jpg": "50% 60%", "/img/ig/10.jpg": "50% 50%", "/img/ig/11.jpg": "50% 50%", "/img/ig/12.jpg": "50% 50%", "/img/ig/13.jpg": "50% 50%", "/img/ig/14.jpg": "50% 50%", "/img/ig/15.jpg": "50% 60%", "/img/ig/16.jpg": "50% 66%", "/img/ig/17.jpg": "50% 72%", "/img/ig/18.jpg": "50% 50%", "/img/ig/19.jpg": "50% 50%", "/img/ig/20.jpg": "50% 50%", "/img/ig/21.jpg": "50% 50%", "/img/ig/22.jpg": "50% 62%"};var T=[].slice.call(document.querySelectorAll('.tl.s img'));if(P.length<=document.querySelectorAll('.tl img').length)return;
+setInterval(function(){var on=[].map.call(document.querySelectorAll('.tl img'),function(i){return i.getAttribute('src')});
+var free=P.filter(function(p){return on.indexOf(p)<0});if(!free.length)return;var im=T[Math.floor(Math.random()*T.length)];
+var nx=free[Math.floor(Math.random()*free.length)];var pre=new Image();pre.onload=function(){im.style.opacity=0;setTimeout(function(){im.src=nx;im.style.objectPosition=Q[nx];im.style.opacity=1},450)};pre.src=nx;},2600);})();
+</script>
+<script>
+// 언어: 주소 ?lang= > 지난번 직접 고른 언어 > 기본 한국어(12/24 사장님 지시 «디폴트는 한국어»). 국기를 누르면 글 전체가 그 언어로 바뀜
+(function(){var T={
+ko:{cta:"구매 · 택배 · 매장 안내",cta1:"Shop · Delivery · Stores",cta2:"购买 · 快递 · 门店",ig:"AVA 공식 인스타그램",ig1:"Official Instagram · @ava.chocolate.bar",ig2:"官方 Instagram",s1:"서울 성수점",a1:"서울 성동구 아차산로 15-8, 1층",s2:"제주 애월점",a2:"제주 제주시 애월읍 애월항로 2, 1층",foot:"운영 시간은 인스타그램 공지 확인"},
+en:{cta:"Shop · Delivery · Stores",cta1:"Order online · Visit our stores",cta2:"",ig:"AVA Official Instagram",ig1:"@ava.chocolate.bar",ig2:"",s1:"Seongsu, Seoul",a1:"1F, 15-8 Achasan-ro, Seongdong-gu, Seoul",s2:"Aewol, Jeju",a2:"1F, 2 Aewolhang-ro, Aewol-eup, Jeju-si, Jeju",foot:"Opening hours: see our Instagram notices"},
+zh:{cta:"购买 · 快递 · 门店",cta1:"网上订购 · 门店信息",cta2:"",ig:"AVA 官方 Instagram",ig1:"@ava.chocolate.bar",ig2:"",s1:"首尔 圣水店",a1:"首尔 城东区 峨嵯山路 15-8, 1楼",s2:"济州 涯月店",a2:"济州 济州市 涯月邑 涯月港路 2, 1楼",foot:"营业时间请查看 Instagram 公告"},
+ja:{cta:"購入 · 配送 · 店舗案内",cta1:"オンライン注文 · 店舗情報",cta2:"",ig:"AVA 公式インスタグラム",ig1:"@ava.chocolate.bar",ig2:"",s1:"ソウル 聖水店",a1:"ソウル 城東区 峨嵯山路 15-8, 1階",s2:"済州 涯月店",a2:"済州 済州市 涯月邑 涯月港路 2, 1階",foot:"営業時間はインスタグラムのお知らせをご確認ください"}};
+var M={ko:["https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%95%84%EC%B0%A8%EC%82%B0%EB%A1%9C%2015-8","https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%95%A0%EC%9B%94%EC%9D%8D%20%EC%95%A0%EC%9B%94%ED%95%AD%EB%A1%9C%202"],
+g:["https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%95%84%EC%B0%A8%EC%82%B0%EB%A1%9C%2015-8","https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%95%A0%EC%9B%94%EC%9D%8D%20%EC%95%A0%EC%9B%94%ED%95%AD%EB%A1%9C%202"]};
+function pick(){var q=(location.search.match(/[?&]lang=(ko|en|zh|ja)/)||[])[1];if(q)return q;try{var s=localStorage.getItem("ava_lang");if(T[s])return s}catch(e){}
+return "ko"}
+function set(l){var d=T[l];document.documentElement.lang=l=="zh"?"zh-Hans":l;
+[].forEach.call(document.querySelectorAll("[data-t]"),function(e){var v=d[e.getAttribute("data-t")];if(v==null)return;e.textContent=v;e.style.display=v?"":"none"});
+[].forEach.call(document.querySelectorAll(".lg"),function(b){var on=b.getAttribute("data-l")==l;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
+var m=l=="ko"?M.ko:M.g,a=document.getElementById("st1"),b=document.getElementById("st2");if(a)a.href=m[0];if(b)b.href=m[1];
+window.AVA_LANG=l;try{localStorage.setItem("ava_lang",l)}catch(e){}}
+[].forEach.call(document.querySelectorAll(".lg"),function(b){b.addEventListener("click",function(){set(b.getAttribute("data-l"))})});
+set(pick());})();
+</script>
+<script>
+// 기록 신호(12/24): 화면 없이 기록 서버로 보냄. 사용자는 기다리지 않음(버튼은 목적지로 바로 이동)
+(function(){var GO="https://go-722451123333.asia-northeast3.run.app/e",h=location.hostname;
+if(h=="127.0.0.1"||h=="localhost"||location.protocol=="file:")return;
+var seg=(location.pathname.split("/")[1]||"").toLowerCase(),q=(location.search.match(/[?&]c=([a-z0-9]{2,4}-[a-z]{2,3})/)||[])[1]||"";
+var code=/^[a-z0-9]{2,4}-[a-z]{2,3}$/.test(seg)?seg:q,site=/github\.io$/.test(h)?"gh":"fb",ref="";
+try{ref=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+function u(t,d){return GO+"?t="+t+"&c="+code+"&s="+site+"&l="+(window.AVA_LANG||"ko")+(d?"&d="+d:"")+(ref?"&r="+encodeURIComponent(ref):"")}
+function send(x,beacon){try{if(beacon&&navigator.sendBeacon&&navigator.sendBeacon(x))return;fetch(x,{mode:"no-cors",keepalive:true})}catch(e){new Image().src=x}}
+send(u("v"));
+var PF={yt:"youtube",ig:"instagram",tt:"tiktok",th:"threads"},m=code.split("-"),lt=document.querySelector('a[data-dest="s"]');
+if(lt){try{var x=new URL(lt.href);x.searchParams.set("utm_source",code?(PF[m[1]]||"hub"):"avahub");x.searchParams.set("utm_medium","hub");if(code)x.searchParams.set("utm_campaign",m[0]);lt.href=x.toString()}catch(e){}}
+[].forEach.call(document.querySelectorAll("a[data-dest]"),function(a){a.addEventListener("click",function(){send(u("c",a.getAttribute("data-dest")),true)})});
+})();
+</script>
+</body>
+</html>
